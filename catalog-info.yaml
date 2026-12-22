@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gcc-creative-studio
+  title: gcc-creative-studio
+  description: Creative Studio application with an Angular frontend and FastAPI backend providing user and tag management.
+  annotations:
+    backstage.io/code-coverage: scm-only
+    github.com/project-slug: equinox-platformx/${{ (parameters.repoURL | parseRepoUrl).repo }}
+  tags:
+    - scss
+    - python
+    - typescript
+spec:
+  type: service
+  lifecycle: production
+  owner: TBD
